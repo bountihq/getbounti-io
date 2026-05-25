@@ -1,6 +1,6 @@
-# getbounti.io — cold-outreach landing page
+# get-bounti.io — cold-outreach landing page
 
-Static landing page served at https://getbounti.io via GitHub Pages.
+Static landing page served at https://get-bounti.io via GitHub Pages.
 
 ## Why this exists
 
@@ -36,7 +36,7 @@ auto-provisioned by GitHub after DNS propagates.
 
 ## DNS records at Namecheap
 
-For `getbounti.io`, apex A records pointing at GitHub Pages IPs:
+For `get-bounti.io`, apex A records pointing at GitHub Pages IPs:
 
 ```
 @  A  185.199.108.153
